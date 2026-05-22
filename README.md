@@ -1,2 +1,3 @@
-# multimodal-sentiment-analysis
-A deep learning based multimodal sentiment analysis framework integrating DistilBERT and Vision Transformers (ViT) for sentiment classification on textual and meme datasets.
+# imdbdataset
+sentiment analysis of imdb
+https://drive.google.com/file/d/1DspU_-bWhXSPuaO7BWUb9axuzXJpleHb/view?usp=sharing video link
